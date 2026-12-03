@@ -50,7 +50,7 @@ Entre as principais entidades do banco de dados estão:
 
 O projeto possui uma versão publicada por meio da plataforma InfinityFree, permitindo o acesso ao sistema pela internet.
 
-**Acesse o projeto:** [(https://redelilas.freedev.app/?i=1)]
+**Acesse o projeto:** (https://redelilas.freedev.app/?i=1)
 
 ## 7. Execução local
 
